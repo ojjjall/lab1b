@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lauza Amru Kasyafa's web development projects and portfolio.">
+  <title>Projects | Lauza Amru Kasyafa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="academic.html">Academic Record</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-inner">
+      <div class="header-text">
+        <h1>Lauza Amru Kasyafa</h1>
+        <p class="header-tagline">My Projects</p>
+      </div>
+      <div class="header-image">
+        <!--
+          NOTE: align="left" is DEPRECATED in HTML5.
+          Modern CSS alternative: float: left; margin-right: 16px;
+          Included here to demonstrate legacy HTML presentation attributes.
+        -->
+        <img
+          src="https://placehold.co/120x120?text=Lauza"
+          alt="Profile photo of Lauza Amru Kasyafa, a Software Engineering student"
+          width="120"
+          height="120"
+          title="Lauza Amru Kasyafa — Software Engineering Student"
+          align="left"
+        >
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects">
+      <h2>My Projects</h2>
+      <p>A selection of web development projects I have completed during my studies at UTM.</p>
+
+      <!-- Project card grid -->
+      <div class="card-grid">
+
+        <!-- Project 1 -->
+        <div class="card">
+          <figure>
+            <a href="https://placehold.co/600x400" target="_blank">
+              <img
+                src="https://placehold.co/600x400?text=E-Commerce+Screenshot"
+                alt="Screenshot of an e-commerce website showing a product listing page with a shopping cart sidebar"
+                width="600"
+                height="400"
+                title="Click to view full-size screenshot"
+              >
+            </a>
+            <figcaption>E-Commerce Website Redesign — click image to view full size</figcaption>
+          </figure>
+          <h3>E-Commerce Website Redesign</h3>
+          <p>
+            A responsive product listing page built with HTML5 and CSS3.
+            Features a product search bar, category filters, and a responsive cart sidebar.
+          </p>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card">
+          <figure>
+            <img
+              src="https://placehold.co/600x350?text=Weather+Dashboard"
+              alt="Screenshot of a weather dashboard showing a 5-day forecast with temperature charts and weather icons"
+              width="600"
+              height="350"
+              title="Weather Dashboard — built using OpenWeatherMap API"
+            >
+            <figcaption>Weather Dashboard — real-time weather using OpenWeatherMap <abbr title="Application Programming Interface">API</abbr></figcaption>
+          </figure>
+          <h3>Weather Dashboard</h3>
+          <p>
+            Built with vanilla JavaScript and the OpenWeatherMap API.
+            Displays current conditions and a 5-day forecast with temperature trends.
+          </p>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card">
+          <figure>
+            <img
+              src="https://placehold.co/600x350?text=Grade+Tracker+App"
+              alt="Screenshot of a student grade tracker app showing a table of subjects, scores, and calculated GPA"
+              width="600"
+              height="350"
+            >
+            <figcaption>Student Grade Tracker — calculates <abbr title="Grade Point Average">GPA</abbr> from user-entered grades</figcaption>
+          </figure>
+          <h3>Student Grade Tracker</h3>
+          <p>
+            A web app that calculates GPA based on user-entered subject grades.
+            Supports both letter grade and percentage input modes.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      <p>Lauza Amru Kasyafa &nbsp;|&nbsp; Universiti Teknologi Malaysia</p>
+      <p>Email: <a href="mailto:lauza@graduate.utm.my">lauza@graduate.utm.my</a></p>
+    </address>
+    <small>&copy; 2025 Lauza Amru Kasyafa. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>
